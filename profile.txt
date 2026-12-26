@@ -1,1 +1,3 @@
 Role: CS Student
+Department: Computer Science (BS CS)
+Semester: 1st Semester
